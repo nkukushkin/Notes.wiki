@@ -1,5 +1,5 @@
-**[Главная](Главная)** 
+**[[Home]]** 
 
-- [Руководства](Guidelines)
-- [Собеседование](Interview)
-- [Новым сотрудникам](Onboarding)
+- [[Guidelines]]
+- [[Interview]]
+- [[Onboarding]]

@@ -1,3 +1,0 @@
-# Swift Code Style
-
-TODO
