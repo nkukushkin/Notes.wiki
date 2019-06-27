@@ -1,6 +1,6 @@
-[Главная](Главная) > **[Гайдлайны](Гайдлайны)**
+[Главная](Home) > **[Руководства](Guidelines)**
 
-- [Git](Git)
-- [Code Style]
-        - [Swift](Swift-Code-Style)
-        - [Objective-C](Objective-C-Code-Style)
+- Стиль написания кода
+  - [Swift](Guidelines-Code-Style-Swift)
+  - [Objective-C](Guidelines-Code-Style-Objective-C)
+- [Система управления версиями](Guidelines-Version-Control-System)
