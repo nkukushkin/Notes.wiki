@@ -1,3 +1,3 @@
-[Главная](Home) > **[Новым сотрудникам](Onboarding)**
+[Home](Home) > **[Onboarding](Onboarding)**
 
-- [Доступ к сервисам](Onboarding-Permissions)
+- [Access](Access)

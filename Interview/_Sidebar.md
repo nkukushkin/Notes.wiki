@@ -1,4 +1,4 @@
-[Главная](Home) > **[Собеседование](Interview)**
+[Home](Home) > **[Interview](Interview)**
 
-- [Code Operation](Interview-Code-Operation)
-- [Code UIView](Interview-Code-UIView)
+- [Interview-Code-Operation](Interview-Code-Operation)
+- [Interview-Code-UIView](Interview-Code-UIView)

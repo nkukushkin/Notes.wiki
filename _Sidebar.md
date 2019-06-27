@@ -1,5 +1,5 @@
-**[[Home]]** 
+**[Home](Home)** 
 
-- [[Guidelines]]
-- [[Interview]]
-- [[Onboarding]]
+- [Guidelines](Guidelines)
+- [Interview](Interview)
+- [Onboarding](Onboarding)
